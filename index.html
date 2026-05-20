@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+<meta name="theme-color" content="#0a0a1a" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<title>🏍️ Bela Rush</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <div class="hud-row">
+        <div id="lives">❤️❤️❤️</div>
+        <div id="coins">🪙 0</div>
+        <div id="score">🏆 0</div>
+      </div>
+      <div class="progress-wrap">
+        <div id="progress"></div>
+      </div>
+      <div id="level-label">Mundo 1 · Fase 1</div>
+    </div>
+
+    <!-- Menu Principal -->
+    <div id="menu" class="screen">
+      <h1>🏍️ BELA<span>Rush</span></h1><br/>
+      <div class="stats">
+        <div>🪙 <span id="menu-coins">0</span></div>
+        <div>🏆 <span id="menu-best">0</span></div>
+      </div>
+      <button id="btn-play" class="btn big">▶ JOGAR</button>
+      <button id="btn-garage" class="btn">🏍️ Garagem</button>
+      <button id="btn-reset" class="btn small">⟲ Resetar</button>
+      <div class="hint">Arraste para os lados ou toque nas laterais para desviar</div>
+      <div class="footer-love">💖 feito com amor para Isabela 💖</div>
+    </div>
+
+    <!-- Garagem -->
+    <div id="garage" class="screen hidden">
+      <h2>🏍️ Garagem</h2>
+      <div id="bikes-list"></div>
+      <button id="btn-garage-back" class="btn">⟵ Voltar</button>
+    </div>
+
+    <!-- Vitoria -->
+    <div id="victory" class="screen hidden">
+      <h2>🏁 Fase Completa!</h2>
+      <div class="big-stat">🪙 <span id="v-coins">0</span></div>
+      <div class="big-stat">🏆 <span id="v-score">0</span></div>
+      <button id="btn-next" class="btn big">▶ Próxima Fase</button>
+      <button id="btn-victory-menu" class="btn">🏠 Menu</button>
+    </div>
+
+    <!-- Game Over -->
+    <div id="gameover" class="screen hidden">
+      <h2>💥 Game Over</h2>
+      <div class="big-stat">🪙 <span id="go-coins">0</span></div>
+      <div class="big-stat">🏆 <span id="go-score">0</span></div>
+      <button id="btn-retry" class="btn big">↺ Tentar de Novo</button>
+      <button id="btn-go-menu" class="btn">🏠 Menu</button>
+    </div>
+
+    <!-- Pause -->
+    <button id="btn-pause" class="hidden">⏸</button>
+    <div id="pause-screen" class="screen hidden">
+      <h2>⏸ Pausado</h2>
+      <button id="btn-resume" class="btn big">▶ Continuar</button>
+      <button id="btn-pause-menu" class="btn">🏠 Menu</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
